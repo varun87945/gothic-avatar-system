@@ -1,18 +1,26 @@
-﻿# Copyright
+# Copyright and license scope
 
 **Gothic Avatar System**
 
-Copyright © 2026 Varun. All Rights Reserved.
+Copyright © 2026 Varun.
 
-The source code, documentation, original designs, artwork, assets,
-and other original materials contained in this repository are
-protected by copyright.
+## Original software
 
-No permission is granted to copy, modify, distribute, publish,
-fork, sublicense, sell, or reuse the project or its source code
-without prior written permission from the copyright holder.
+The original software source code and associated technical documentation that
+Varun has the right to license are licensed under the [MIT License](LICENSE).
+The copyright and MIT permission notices must accompany copies or substantial
+portions of the licensed software.
 
-A public GitHub repository does not mean that the contents are
-licensed for reuse.
+## Artwork and media
 
-For permission requests, contact the copyright holder.
+Original artwork, character designs, 3D models, textures, animation files,
+and other non-code media are excluded from the software's MIT license.
+All rights in Varun's own excluded materials are reserved; separate written
+permission is required for uses not otherwise authorized by law.
+
+Third-party software, dependencies, and assets retain their respective
+copyright notices and license terms. This repository grants no additional
+rights in those materials. See the [asset notice](ASSET-LICENSE.md).
+
+For permission requests regarding Varun's own excluded material, contact the
+copyright holder.
