@@ -1,10 +1,9 @@
 ﻿/*
  * Gothic Avatar System
- * Copyright © 2026 Varun. All Rights Reserved.
+ * Copyright © 2026 Varun.
  *
- * This source code is proprietary.
- * Unauthorized copying, modification, distribution,
- * publication, or reuse is prohibited.
+ * SPDX-License-Identifier: MIT
+ * Original software source code; see the repository LICENSE for scope.
  */
 import { useCallback, useRef } from "react";
 import { SpeechQueue } from "@/lib/speech/speechQueue";

@@ -1,10 +1,9 @@
 ﻿/*
  * Gothic Avatar System
- * Copyright © 2026 Varun. All Rights Reserved.
+ * Copyright © 2026 Varun.
  *
- * This source code is proprietary.
- * Unauthorized copying, modification, distribution,
- * publication, or reuse is prohibited.
+ * SPDX-License-Identifier: MIT
+ * Original software source code; see the repository LICENSE for scope.
  */
 export const clamp = (value: number, min: number, max: number) =>
   Math.min(Math.max(value, min), max);
